@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PaperPrep — Practice tests</title>
+<link rel="icon" href="./paper.svg">
+<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./dashboard.css">
+<meta name="description" content="Practice timed exams with your own PDFs, scans and Word files. Papers are processed in your browser."><header><nav>
+<button class="brand" onclick="dashboard()"><svg viewBox="0 0 40 42" width="37" fill="none"><rect x="2" y="7" width="27" height="33" rx="6" fill="#87dab6" transform="rotate(-9 15 23)"/><rect x="9" y="2" width="29" height="35" rx="6" fill="#07855e"/><path d="M16 19l5 5 10-11" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"/></svg>Paper<span>Prep</span></button>
+<button id="progress" onclick="dashboard()"><i data-lucide="chart-no-axes-combined"></i>Dashboard</button>
+<button id="create" onclick="home()"><i data-lucide="circle-plus"></i>Create test</button>
+<button id="tests" onclick="library()"><i data-lucide="library-big"></i>My tests</button>
+<button id="help" aria-label="How it works" title="How it works" onclick="helpBox()"><i data-lucide="circle-help"></i><span>How it works</span></button>
+<button class="settings" aria-label="Test settings" onclick="settings()"><i data-lucide="settings"></i></button>
+<button id="account" onclick="accountBox()"><i data-lucide="circle-user-round"></i>Sign in</button>
+</nav></header>
+<div id="syncBar" hidden role="status"></div>
+<main></main><dialog></dialog>
+<template id="landing">
+<section class="hero">
+<div><h1>Turn your <br class="compact">question paper<br>into a <em>practice test.</em></h1>
+<p>Upload a paper to automatically extract questions, options<br class="wide"> and answers, then practice in a CBT-style exam.</p></div>
+<img src="./paper.svg" alt="">
+</section>
+<section class="drop" id="drop">
+<div class="cloud"><i data-lucide="cloud-upload"></i></div>
+<h2>Drop your question paper here</h2>
+<p>or select a file from your computer</p>
+<button class="primary browse" onclick="document.querySelector('#file').click()"><i data-lucide="folder-open"></i>Browse files</button>
+<input type="file" id="file" hidden accept=".pdf,.docx,.txt,.odt,.rtf,.png,.jpg,.jpeg,.webp" onchange="upload(this.files[0])">
+<div class="formats"><span><i data-lucide="file-text"></i>PDF</span><span><i data-lucide="file-type-2"></i>Word</span><span><i data-lucide="image"></i>Images</span><span><i data-lucide="file"></i>Text</span><b></b>Max 25 MB</div>
+</section>
+<section class="sample row">
+<div class="book"><i data-lucide="notebook-pen"></i></div>
+<div><strong>Don’t have a paper handy?</strong><p>See how it works with a 5-question sample test.</p></div>
+<button class="outline" onclick="demo()">Try sample test <i data-lucide="arrow-right"></i></button>
+</section>
+</template>
+<script src="./icons.js"></script><script src="./visuals.js"></script>
+<script src="./google-config.js"></script><script src="./accounts.js"></script><script src="./dashboard.js"></script><script src="./runtime/pyodide.js"></script><script src="./runtime/tesseract.min.js"></script><script>window.webEdition=true</script><script src="./mobile.js"></script><script src="./app.js"></script>
+</html>
