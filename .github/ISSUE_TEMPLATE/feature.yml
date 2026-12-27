@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest an improvement for PaperPrep.
+title: "[Feature] "
+body:
+  - type: textarea
+    attributes:
+      label: What are you trying to do?
+      description: Describe the problem and which edition you use.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: What would help?
+      description: Give an example of how you would use the change.
+    validations:
+      required: true
