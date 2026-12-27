@@ -1,0 +1,47 @@
+body{-webkit-text-size-adjust:100%;overscroll-behavior-y:none}
+button{min-height:42px;touch-action:manipulation}
+button:active{opacity:.8}
+select,input,textarea{font-size:16px}
+dialog{width:min(540px,96%);max-height:94dvh}
+main{margin-bottom:32px}
+.stem{white-space:pre-line}
+.exam-title{overflow-wrap:anywhere}
+.question-img,.answer-img{object-fit:contain}
+@media(max-width:720px){
+  main{width:94%;margin-top:16px}
+  nav{grid-template-rows:48px 44px;padding-top:2px}
+  nav .settings,#help{top:5px}
+  nav button{padding:6px 3px}
+  #account{min-height:36px}
+  .bar{gap:8px;margin-bottom:12px}
+  .bar h2{font-size:20px;line-height:1.25}
+  .bar:has(#time) h2{width:100%;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;font-size:16px}
+  .bar #time{font-variant-numeric:tabular-nums}
+  .bar .push{margin-left:0;margin-right:auto}
+  .subject-tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin;gap:6px}
+  .subject-tabs button{flex:none;max-width:72vw;line-height:1.25;padding:8px 12px;font-size:13px}
+  .split{grid-template-columns:minmax(0,1fr);gap:0}
+  .split .card,dialog{padding:15px}
+  .split .card>.row:first-child{gap:4px}
+  .split .card>.row:first-child button{padding:5px;font-size:13px}
+  .split .pill{font-size:13px}
+  .split .actions{gap:5px;justify-content:space-between;margin-top:12px;padding-top:12px}
+  .split .actions button{padding:10px 6px;font-size:13px;gap:3px;margin:0}
+  .split .actions .primary{padding:10px 12px}
+  .option{margin:10px 0;padding:11px 10px;font-size:16px}
+  .stem{font-size:18px;margin:14px 0}
+  .formula{font-size:1.05em}
+  .formula .equation{display:block;overflow-x:auto}
+  .reading .reading-text{max-height:28dvh}
+  .card,.stack{min-width:0}
+  .dash .bar>div{flex:1;min-width:0}
+  .dash .bar .outline{font-size:12px;max-width:40%;padding:7px 9px}
+  .dash .welcome{padding:18px}
+  .dash .welcome h1{letter-spacing:-.7px}
+  .dash .welcome p{font-size:13px}
+  .dash .welcome .row{margin-top:12px}
+  .dash .welcome .row button{padding:10px 8px}
+  dialog:has(#rules) .actions{bottom:-15px;margin-bottom:-15px}
+  dialog .actions{gap:6px}
+  .scroll-table{-webkit-overflow-scrolling:touch}
+}

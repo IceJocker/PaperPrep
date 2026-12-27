@@ -1,0 +1,32 @@
+1. A car travels 150 km in 3 hours. What is its average speed?
+A) 30 km/h
+B) 45 km/h
+C) 50 km/h
+D) 60 km/h
+Answer: C
+Explanation: Divide the distance by the time: 150 ÷ 3 = 50 km/h.
+2. Which organelle produces most of the ATP in a human cell?
+A) Nucleus
+B) Mitochondrion
+C) Ribosome
+D) Lysosome
+Answer: B
+3. If 3x + 5 = 20, what is x?
+A) 3
+B) 4
+C) 5
+D) 6
+Answer: C
+4. Which element has atomic number 8?
+A) Oxygen
+B) Carbon
+C) Hydrogen
+D) Nitrogen
+Answer: A
+5. Which number comes next in the series: 2, 6, 12, 20, 30, …?
+A) 32
+B) 36
+C) 40
+D) 42
+Answer: D
+Explanation: Consecutive differences increase by two. Add 12 to 30.

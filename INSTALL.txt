@@ -1,0 +1,34 @@
+PaperPrep - Installation and updates
+
+Windows 10/11 (64-bit)
+Double-click PaperPrep.exe. The dashboard opens in its own window. Use
+Fullscreen or F11 in a test and Esc to return. Windows may warn about an
+unknown publisher because the EXE is unsigned. Requires Microsoft Edge
+WebView2 Runtime (usually included with Windows) and .NET Framework 4.8.
+To update, save your work, close PaperPrep and replace the EXE.
+
+Moving from an earlier browser version:
+Choose Sign in > Import browser history & accounts in the desktop app.
+On the same PC, open http://127.0.0.1:5055/#copy in the original browser
+profile and enter the code. Guest attempts, local settings and encrypted
+local accounts are copied once. Existing entries are skipped. Keep using
+your original passwords. Browser and desktop histories then stay separate.
+For Google Drive, use a profile file in a synced Drive for desktop folder.
+Direct Google sign-in requires the browser version and a configured client ID.
+
+Android 8 or later, with an up-to-date Android System WebView
+Copy PaperPrep.apk to the phone. Open it in Files and choose Install. If
+prompted, allow this source to install apps only for the installation.
+For updates, install a newer APK signed by the same publisher over the app.
+Uninstalling or clearing app storage deletes local history.
+
+Android runs offline. It uses simpler subject detection than Windows.
+Review questions and keys before starting, especially on scanned papers.
+Android does not sign in to Google or sync automatically.
+
+Moving your history
+Sign in to a local account. If needed, copy guest attempts into that account.
+Open your account and select Download encrypted backup. Keep the password
+safe. Transfer the .paperprep file using a cable or your own Drive folder.
+On the other device select Sign in > Restore an encrypted backup and choose
+a new local username. The backup is a snapshot; later edits stay separate.

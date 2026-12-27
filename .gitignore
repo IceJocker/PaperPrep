@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.paperprep
+client_secret*.json
+credentials*.json
+token.json
+tokens.json
+*.pem
+*.key
+build/
+dist/
+*.jks
+*.keystore
+*.p12
